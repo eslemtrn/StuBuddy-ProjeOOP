@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ProjeOOP.StuBuddyLibrary.Kullanici">
+    <Position X="4.75" Y="2.5" Width="1.75" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="ProjeOOP.StuBuddyLibrary.Ogrenci">
+    <Position X="2.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="ProjeOOP.StuBuddyLibrary.Moderator">
+    <Position X="6.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="ProjeOOP.StuBuddyLibrary.YardimTalebi" BaseTypeListCollapsed="true">
+    <Position X="9.25" Y="3.25" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ProjeOOP.StuBuddyLibrary.CalismaGrubu">
+    <Position X="11.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="ProjeOOP.StuBuddyLibrary.Rozet">
+    <Position X="11.5" Y="4" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="ProjeOOP.StuBuddyLibrary.VeriDeposu">
+    <Position X="0.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Interface Name="ProjeOOP.StuBuddyLibrary.IOnaylanabilir">
+    <Position X="7.25" Y="0.5" Width="2" />
+    <TypeIdentifier />
+  </Interface>
+  <Interface Name="ProjeOOP.StuBuddyLibrary.IPuanlanabilir">
+    <Position X="3.75" Y="0.5" Width="1.75" />
+    <TypeIdentifier />
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
